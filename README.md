@@ -64,6 +64,7 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Character Bible](docs/40-character-bible.md)
 - [Story World Bible](docs/41-story-world-bible.md)
 - [IP Business Foundation](docs/42-ip-business-foundation.md)
+- [Character Identity & Core Concept](docs/43-character-identity-and-core-concept.md)
 
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
