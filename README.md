@@ -96,3 +96,21 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 
 ## Current production milestone
 Execute the text-first source audit, model-sheet brief, ten-panel storyboard brief, and continuity package before any visual generation. Genspark is a production workspace only; no paid or credit-consuming generation is authorized by default. Do not treat proposals in the development docs as finalized story facts.
+
+---
+
+## Visual Production Package — v0.1 (2026-12-22)
+
+**Status:** PRODUCTION PACKAGE COMPLETE FOR OWNER REVIEW — NOT CANON LOCKED
+**Method:** zero-credit local vector pipeline (SVG → rsvg-convert → PNG; ffmpeg animatic). Credits consumed: 0.
+
+- Source reconciliation: `MAEVIRO/01_SOURCE_AND_REFERENCES/MAEVIRO_SOURCE_REGISTER_v001.md`
+- Model sheets MS-A…MS-G: `MAEVIRO/02_CHARACTER_MODEL_SHEET/`, `03_EXPRESSIONS_AND_POSES/`, `04_COSTUME_AND_PROPS/`
+- Storyboard P01–P10 (v001 original + v002 corrections) + consolidated board: `MAEVIRO/05_STORYBOARD/`, `07_CORRECTIONS/`
+- Visual QA report: `MAEVIRO/06_VISUAL_QA/MAEVIRO_VISUAL_QA_REPORT_v001.md`
+- Animatic (9:00, 1920×1080, 24 fps): `MAEVIRO/08_ANIMATIC/MAEVIRO_EP01_ANIMATIC_v001.mp4` (+ `08_ANIMATIC/…TIMELINE_v001.md`)
+- Final exports: `MAEVIRO/09_FINAL_EXPORTS/`
+- Final production report: `MAEVIRO/10_PRODUCTION_REPORT/MAEVIRO_FINAL_PRODUCTION_REPORT_v001.md`
+- Generator tooling: `MAEVIRO/00_TOOLS/`
+
+All visual details (skin tone, eye colour, exact age/height) remain PROVISIONAL unless already specified in docs 45/49/51. Owner review required before any canon lock.
