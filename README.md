@@ -72,6 +72,7 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 ### Visual production and handoff
 - [Final Model Sheet & Storyboard Production Specification](docs/45-final-model-sheet-and-storyboard-production-specification.md)
 - [Genspark Production Workflow & Handoff Pack](docs/46-genspark-production-workflow-and-handoff.md)
+- [Master Production System Prompt & Execution Playbook](docs/47-master-production-system-prompt-and-execution-playbook.md)
 
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
@@ -87,5 +88,4 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 8. GitHub is the canon and decision source; external workspaces are production workspaces only.
 
 ## Current production milestone
-Prepare and review the model sheet specification and ten-panel pilot storyboard before any animatic or pilot production. Genspark handoff is text/workflow-first; no new image generation is authorized by default. Do not treat proposals in the development docs as finalized story facts.
-
+Execute the text-first source audit, model-sheet brief, ten-panel storyboard brief, and continuity package before any visual generation. Genspark is a production workspace only; no paid or credit-consuming generation is authorized by default. Do not treat proposals in the development docs as finalized story facts.
