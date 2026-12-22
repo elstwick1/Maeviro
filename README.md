@@ -9,7 +9,9 @@
 Build an original, emotionally resonant character and a durable intellectual-property world capable of growing across stories, animation, comics, games, publishing, collectibles, and carefully selected licensing.
 
 ## Important truth
-This repository is a **development bible and decision framework**, not a claim that the character's story, appearance, name rights, or trademark availability are finalized. Creative choices marked **TBD / PROPOSAL** need owner approval and development.
+This repository is the **primary source of truth for Maeviro's development, production references, decisions, and canon status**. It is a development bible and decision framework—not a claim that the character's story, appearance, name rights, or trademark availability are finalized. Creative choices marked **TBD / PROPOSAL** need owner approval.
+
+External tools such as Genspark may organize or develop production materials, but they do not own or silently change canon. Accepted outputs must be reviewed and synchronized back into this repository.
 
 ## Core creative ambition
 Create a character who feels human, warm, memorable, and iconic—not a generic fantasy name or a merch-first mascot. The character should be easy to say in Indonesian, English, and Vietnamese, while remaining globally adaptable.
@@ -67,6 +69,10 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Character Identity & Core Concept](docs/43-character-identity-and-core-concept.md)
 - [Character Design Sheet & Pilot Storyboard](docs/44-character-design-sheet-and-pilot-storyboard.md)
 
+### Visual production and handoff
+- [Final Model Sheet & Storyboard Production Specification](docs/45-final-model-sheet-and-storyboard-production-specification.md)
+- [Genspark Production Workflow & Handoff Pack](docs/46-genspark-production-workflow-and-handoff.md)
+
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
 
@@ -75,9 +81,11 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 2. Build a recognizable character through consistent behavior, silhouette, voice, values, and story.
 3. Make the IP adaptable without diluting its core identity.
 4. Separate confirmed facts from creative proposals and research hypotheses.
-5. Rp0-first; no paid research, subscriptions, domains, filings, production vendors, or promotional spend without explicit approval.
+5. Rp0-first; no paid research, subscriptions, domains, filings, production vendors, image/video credits, or promotional spend without explicit approval.
 6. Never represent public-web screening as legal clearance.
 7. Keep the protagonist's name separate from studio/company names.
+8. GitHub is the canon and decision source; external workspaces are production workspaces only.
 
-## First milestone
-Choose and approve a concept lane, genre, target age, premise, character core, world rule, emotional promise, and first format. Then turn approved decisions into canon and build the pilot. Do not treat proposals in the development docs as finalized story facts.
+## Current production milestone
+Prepare and review the model sheet specification and ten-panel pilot storyboard before any animatic or pilot production. Genspark handoff is text/workflow-first; no new image generation is authorized by default. Do not treat proposals in the development docs as finalized story facts.
+
