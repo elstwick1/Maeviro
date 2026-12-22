@@ -9,25 +9,54 @@
 Build an original, emotionally resonant character and a durable intellectual-property world capable of growing across stories, animation, comics, games, publishing, collectibles, and carefully selected licensing.
 
 ## Important truth
-This repository begins as a **development bible and decision framework**, not a claim that the character's story, appearance, name rights, or trademark availability are finalized. Creative choices marked **TBD / PROPOSAL** need owner approval and development.
+This repository is a **development bible and decision framework**, not a claim that the character's story, appearance, name rights, or trademark availability are finalized. Creative choices marked **TBD / PROPOSAL** need owner approval and development.
 
 ## Core creative ambition
 Create a character who feels human, warm, memorable, and iconic—not a generic fantasy name or a merch-first mascot. The character should be easy to say in Indonesian, English, and Vietnamese, while remaining globally adaptable.
 
 ## Document map
+
+### Foundation
 - [Project charter](docs/01-project-charter.md)
 - [Creative brief](docs/02-creative-brief.md)
 - [Character bible](docs/03-character-bible.md)
 - [World and story framework](docs/04-world-story-framework.md)
-- [Narrative and season/arc plan](docs/05-narrative-roadmap.md)
-- [Visual identity brief](docs/06-visual-development.md)
-- [Audience and positioning](docs/07-audience-positioning.md)
-- [IP, brand and franchise strategy](docs/08-ip-franchise-strategy.md)
-- [Content and production plan](docs/09-content-production.md)
-- [Launch and growth plan](docs/10-launch-growth.md)
-- [Legal and name clearance checklist](docs/11-name-rights-clearance.md)
-- [Canon and continuity rules](docs/12-canon-governance.md)
-- [Open decisions and research log](docs/13-open-decisions.md)
+- [Narrative roadmap](docs/05-narrative-roadmap.md)
+- [Visual development](docs/06-visual-development.md)
+- [Audience positioning](docs/07-audience-positioning.md)
+- [IP and franchise strategy](docs/08-ip-franchise-strategy.md)
+- [Content production](docs/09-content-production.md)
+- [Launch and growth](docs/10-launch-growth.md)
+- [Name and rights clearance](docs/11-name-rights-clearance.md)
+- [Canon governance](docs/12-canon-governance.md)
+- [Open decisions](docs/13-open-decisions.md)
+
+### Character and story development
+- [Character Master Bible v1](docs/14-character-master-bible-v1.md)
+- [Concept and premise options](docs/15-concept-and-premise-options.md)
+- [Psychology and voice](docs/16-character-psychology-and-voice.md)
+- [Supporting cast and relationships](docs/17-supporting-cast-and-relationship-bible.md)
+- [Antagonist and conflict design](docs/18-antagonist-and-conflict-design.md)
+- [Power system and action design](docs/19-power-system-and-action-design.md)
+- [Worldbuilding and lore bible](docs/20-worldbuilding-lore-bible.md)
+- [Pilot and opening design](docs/21-pilot-story-and-opening.md)
+- [Series arc and episode engine](docs/22-series-arc-and-episode-engine.md)
+- [Visual style and design system](docs/23-visual-style-and-design-system.md)
+
+### Franchise, production and launch
+- [Brand identity and franchise guide](docs/24-brand-identity-and-franchise-guide.md)
+- [Cross-media adaptation plan](docs/25-cross-media-adaptation-plan.md)
+- [Audience research and comparable IP](docs/26-audience-research-and-comparable-ip.md)
+- [Production pipeline and quality gates](docs/27-production-pipeline-and-quality-gates.md)
+- [Launch content and community plan](docs/28-launch-content-and-community-plan.md)
+- [Commercial model and franchise economics](docs/29-commercial-model-and-franchise-economics.md)
+- [Localization and cultural adaptation](docs/30-localization-and-cultural-adaptation.md)
+- [Risk register](docs/31-risk-register-and-mitigation.md)
+- [Project roadmap and milestones](docs/32-project-roadmap-and-milestones.md)
+- [Pitch and franchise package outline](docs/33-pitch-and-franchise-package-outline.md)
+- [Asset register and rights log](docs/34-asset-register-and-rights-log.md)
+- [Creative review and originality checklist](docs/35-creative-review-and-originality-checklist.md)
+- [Decision log and canon lock template](docs/36-decision-log-and-canon-lock-template.md)
 
 ## Current principles
 1. Originality and emotional truth before monetization.
@@ -39,4 +68,4 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 7. Keep the protagonist's name separate from studio/company names.
 
 ## First milestone
-Approve a one-page concept (genre, premise, age range, character core, world, emotional promise) before locking detailed canon or commissioning/generating final design assets.
+Choose and approve a concept lane, genre, target age, premise, character core, world rule, emotional promise, and first format. Then turn approved decisions into canon and build the pilot. Do not treat proposals in the development docs as finalized story facts.
