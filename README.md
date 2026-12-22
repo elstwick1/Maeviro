@@ -69,6 +69,13 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Character Identity & Core Concept](docs/43-character-identity-and-core-concept.md)
 - [Character Design Sheet & Pilot Storyboard](docs/44-character-design-sheet-and-pilot-storyboard.md)
 
+### Execution package — 2026-12-23
+- [Execution source audit and register](docs/48-execution-source-audit-and-register.md)
+- [Model-sheet asset production pack](docs/49-model-sheet-asset-production-pack.md)
+- [Pilot storyboard shot breakdown](docs/50-pilot-storyboard-shot-breakdown.md)
+- [Continuity, art direction and quality gates](docs/51-continuity-art-direction-and-quality-gates.md)
+- [Animatic readiness and production gate](docs/52-animatic-readiness-and-production-gate.md)
+
 ### Visual production and handoff
 - [Final Model Sheet & Storyboard Production Specification](docs/45-final-model-sheet-and-storyboard-production-specification.md)
 - [Genspark Production Workflow & Handoff Pack](docs/46-genspark-production-workflow-and-handoff.md)
