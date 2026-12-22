@@ -58,6 +58,13 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Creative review and originality checklist](docs/35-creative-review-and-originality-checklist.md)
 - [Decision log and canon lock template](docs/36-decision-log-and-canon-lock-template.md)
 
+### Integrated character and venture foundation
+- [Character Architecture](docs/38-character-architecture.md)
+- [Real-Life Journey Bible](docs/39-real-life-journey-bible.md)
+- [Character Bible](docs/40-character-bible.md)
+- [Story World Bible](docs/41-story-world-bible.md)
+- [IP Business Foundation](docs/42-ip-business-foundation.md)
+
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
 
