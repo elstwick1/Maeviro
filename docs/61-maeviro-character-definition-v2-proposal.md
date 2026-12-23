@@ -171,3 +171,12 @@ Use only after owner approval and final visual approval.
 ## 14. Canon status
 
 Everything in this document is a **PROPOSAL** unless separately recorded as CANON in the decision register. No age, family, hometown, relationship, visual detail, or story event is silently locked by this document.
+
+
+## Owner approval and canon status — 2026-12-23
+
+The owner explicitly approved and locked the baseline in this document. Canon includes the core proposition; barber, developing runner and digital creator/builder identity; The Craft, The Miles, The Build, The People and The Inner Life; the psychological engine and behavioural signature; personality, habits, flaws, voice and consent boundaries; grounded anime-inspired visual direction, mid-20s appearance, medium-length hair and warm presence; being born with a divine calling expressed through a hybrid explicit/subtle spiritual approach; the three starter story premises and introductory direction.
+
+**CANON STATUS: LOCKED BASELINE.** Genspark must treat this baseline as approved and must not ask for the same approval again. Routine unspecified details such as fictional town, shop name, supporting-cast names, palette refinements and incidental biography are delegated as reversible production defaults. Choose coherent, original, non-identifying details, record them, and continue without asking routine questions.
+
+This approval does not certify trademark availability, copyright clearance, third-party asset rights or final visual QA. Those are verification tasks, not reasons to stop unrelated internal production. Public release and unapproved paid expenditure remain separately controlled.
