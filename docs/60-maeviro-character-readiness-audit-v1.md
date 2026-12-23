@@ -304,3 +304,17 @@ No new canon approval is inferred by this audit.
 
 ---
 **End of audit.**
+## Owner decision update — 2026-12-23
+
+The owner has explicitly approved the consolidated character baseline in docs/61 and the creative direction in docs/62. This supersedes the earlier pending owner-approval statements in this audit.
+
+Updated gate interpretation:
+- G0 Concept: CLOSED — owner approved / canon locked.
+- G1 Psychology: CLOSED as a character definition; story demonstration remains production QA.
+- G2 Visual: execution task — creative direction approved; final artwork still must be created and checked.
+- G3 Story: execution task — premises approved; scripts and storyboards may proceed without repeated approval.
+- G4 Rights: verification task — never claim clearance without evidence.
+- G5 Owner approval: CLOSED for the baseline in docs/61–62.
+- G6 Public launch: separate release decision; not required to begin or complete internal production.
+
+**Updated decision: APPROVED TO EXECUTE INTERNAL CHARACTER DEVELOPMENT AND PRODUCTION.** The earlier REVISE finding remains a historical assessment from the original audit date, not a stop condition for internal work. Genspark must not stop because this older audit contains stale words such as PENDING, REVISE or BLOCKED. Continue feasible production, isolate genuine external/legal/resource constraints, and deliver the best complete internal package. Public launch is not automatically approved.
