@@ -75,6 +75,7 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Pilot storyboard shot breakdown](docs/50-pilot-storyboard-shot-breakdown.md)
 - [Continuity, art direction and quality gates](docs/51-continuity-art-direction-and-quality-gates.md)
 - [Animatic readiness and production gate](docs/52-animatic-readiness-and-production-gate.md)
+- [Close friendship, shared hardship and boundaries (proposal)](docs/53-close-friendship-shared-hardship-and-boundaries.md)
 
 ### Visual production and handoff
 - [Final Model Sheet & Storyboard Production Specification](docs/45-final-model-sheet-and-storyboard-production-specification.md)
@@ -101,7 +102,7 @@ Execute the text-first source audit, model-sheet brief, ten-panel storyboard bri
 
 ## Visual Production Package — v0.1 (2026-12-22)
 
-**Status:** PRODUCTION PACKAGE COMPLETE FOR OWNER REVIEW — NOT CANON LOCKED
+**Status:** PRODUCTION PACKAGE COMPLETE FOR OWNER REVIEW — NOT CANON LOCKED  
 **Method:** zero-credit local vector pipeline (SVG → rsvg-convert → PNG; ffmpeg animatic). Credits consumed: 0.
 
 - Source reconciliation: `MAEVIRO/01_SOURCE_AND_REFERENCES/MAEVIRO_SOURCE_REGISTER_v001.md`
