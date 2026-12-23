@@ -82,6 +82,12 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 - [Genspark Production Workflow & Handoff Pack](docs/46-genspark-production-workflow-and-handoff.md)
 - [Master Production System Prompt & Execution Playbook](docs/47-master-production-system-prompt-and-execution-playbook.md)
 
+### Business execution package — 2026-12-23
+- [IP venture commercial execution plan v1](docs/54-ip-venture-commercial-execution-plan-v1.md)
+- [First digital product specification v1](docs/55-maeviro-first-digital-product-spec-v1.md)
+- [30-day content and launch pack v1](docs/56-maeviro-30-day-content-launch-pack-v1.md)
+- [First digital product manuscript v1](docs/57-first-digital-product-manuscript-v1.md)
+
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
 
