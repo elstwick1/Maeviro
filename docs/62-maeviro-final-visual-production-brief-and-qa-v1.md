@@ -172,3 +172,11 @@ A visual asset is not final merely because it exists in the repository. It must:
 - receive explicit owner approval.
 
 The current v001 vector package remains **PROVISIONAL REFERENCE**. It must not be relabelled final or canon-approved without the above steps.
+
+## Owner approval update — 2026-12-23
+
+The owner has approved the creative direction in this brief: grounded anime-inspired style, mid-20s appearance (use 25 as the production default), medium-length hair, warm/observant presence, practical contemporary wardrobe, and the Craft / Miles / Build identity architecture.
+
+**Creative direction: OWNER APPROVED.** Execute silhouette exploration, select the strongest design direction, and produce the model-sheet package without asking for another approval of the same direction. Routine visual details are delegated as production defaults and must be recorded.
+
+The artwork itself is not automatically final merely because the direction is approved. Continue visual QA and provenance checks; revise failed assets without stopping unrelated work. Use zero-cost production routes first. If an operation consumes paid or limited credits, continue all non-credit tasks and prepare its prompts/queue; do not spend credits without explicit approval for that spend. Public release remains separate.
