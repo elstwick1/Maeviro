@@ -90,6 +90,13 @@ Create a character who feels human, warm, memorable, and iconic—not a generic 
 
 ### Official web experience
 - [Maeviro Official Web Portal — Product & Experience Concept v1](docs/37-maeviro-official-web-portal-concept.md)
+- [Maeviro Official — MVP Build & Distribution Specification v1](docs/58-maeviro-official-platform-mvp-v1.md)
+- [Maeviro Character Depth Workbook v1](docs/59-character-depth-workbook-v1.md)
+
+### Website preview
+- Static responsive preview entry point: [index.html](index.html)
+- Local development source copy: [site/index.html](site/index.html)
+- Not deployed; owner approval and QA still required.
 
 ## Current principles
 1. Originality and emotional truth before monetization.
