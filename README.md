@@ -109,3 +109,11 @@ The audit found that the visual package is useful and internally reviewed, but i
 6. Narrative rollout and distribution after the character is approved.
 
 No public deployment, paid resource, canon lock, or commercial launch is authorised by this status update.
+
+## Owner approval update — 2026-12-23
+
+The owner explicitly approved and canon-locked the baseline in docs/61 and the creative direction in docs/62. Genspark is authorized to execute internal character development, visual production, story, storyboard, continuity and QA tasks without asking for the same creative approval again. Routine unspecified details are delegated as reversible production defaults.
+
+Active execution authority: [Genspark Master System Prompt v2](docs/63-maeviro-genspark-master-system-prompt-v2.md). Older pending-approval language in historical documents is superseded by this owner decision and docs/63.
+
+**Important distinction:** internal production is authorized; public launch, legal/trademark clearance and unapproved paid spending are not automatically authorized.
