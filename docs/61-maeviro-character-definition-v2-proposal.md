@@ -1,8 +1,8 @@
-# Maeviro — Character Definition v2 (Proposal)
+# Maeviro — Character Definition v2 (Canon-Locked Baseline)
 
-**Status:** Consolidated creative proposal; NOT canon-locked.  
+**Status:** OWNER APPROVED — CANON LOCKED BASELINE (2026-12-23).  
 **Supersedes:** No prior document. This is a convergence layer, not a replacement for the detailed production specs.  
-**Authority:** Owner approval required for every canon decision.
+**Authority:** Owner approval recorded 2026-12-23; this baseline is the current canon authority.
 
 ## 1. The character in one sentence
 
