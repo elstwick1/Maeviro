@@ -1,13 +1,13 @@
 # Maeviro — Final Visual Production Brief & QA v1
 
-**Status:** Production brief; visual decisions remain provisional until owner approval.  
+**Status:** OWNER-APPROVED CREATIVE DIRECTION — EXECUTION READY (2026-12-23).  
 **Purpose:** Convert the existing vector model-sheet package into a consistent, anime-grounded character design that can be reproduced across illustration, comics, animation, and digital media.
 
 ## 1. Target
 
 A grounded, contemporary anime-inspired adult character with a warm, observant presence. He should feel like a real working young adult rather than a generic action hero, fashion model, or motivational mascot.
 
-Current direction carried forward as proposals:
+Owner-approved creative direction:
 - apparent age: mid-20s;
 - medium hair;
 - warm personality;
