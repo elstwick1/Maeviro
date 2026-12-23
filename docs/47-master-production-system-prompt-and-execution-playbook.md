@@ -267,3 +267,9 @@ Only after these text-first outputs are reviewed should the owner decide whether
 Text-first workflow is complete when the source audit distinguishes accessible from missing files; model-sheet brief covers all specified views; storyboard brief covers ten panels; continuity guide covers character, costume, props, UI, colour and acting; open decisions are listed; resource report confirms zero paid spend and zero unapproved credits; and the owner has a clear review package.
 
 **Current status:** playbook ready. This document does not mean Genspark has been executed, visual assets generated, or an animatic produced.
+
+## Supersession notice — 2026-12-23
+
+This v1 playbook is retained as historical workflow documentation. Its earlier owner-approval gate and instruction to stop for approval of the written character baseline are superseded by the owner approval recorded in docs/61 and docs/62 and by the active execution authority in docs/63-maeviro-genspark-master-system-prompt-v2.md.
+
+Do not use this older playbook's approval-pending language to block internal execution. Use docs/63 as the active master prompt.
